@@ -1,0 +1,43 @@
+{% extends 'layouts/dashboard.html.twig' %}
+
+{% block dashboard_content %}
+<section class="dashboard-overview">
+  <div class="overview-container">
+    {# Header #}
+    <div class="overview-header">
+      <h1 class="welcome-text">
+        Welcome, {{ user.name is defined ? user.name : 'User' }} 👋
+      </h1>
+
+      <form method="post" action="{{ path('app_logout') }}">
+        <button type="submit" class="logout-btn">Logout</button>
+      </form>
+    </div>
+
+    {# Stats Section #}
+    <div class="stats-grid">
+      <div class="stat-card">
+        <p class="stat-number total">{{ stats.total }}</p>
+        <p class="stat-label">Total Tickets</p>
+      </div>
+
+      <div class="stat-card">
+        <p class="stat-number open">{{ stats.open }}</p>
+        <p class="stat-label">Open Tickets</p>
+      </div>
+
+      <div class="stat-card">
+        <p class="stat-number resolved">{{ stats.resolved }}</p>
+        <p class="stat-label">Resolved Tickets</p>
+      </div>
+    </div>
+
+    {# Navigation to Ticket Management #}
+    <div class="ticket-link-wrapper">
+      <a href="{{ path('app_tickets') }}" class="ticket-btn">
+        Go to Ticket Management
+      </a>
+    </div>
+  </div>
+</section>
+{% endblock %}

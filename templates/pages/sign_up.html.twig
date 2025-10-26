@@ -1,0 +1,72 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Sign Up | Faaji Sticks{% endblock %}
+
+{% block body %}
+<section class="signup-section">
+  {% if toast %}
+    <div class="toast {{ toast.type }}">
+      {{ toast.message }}
+    </div>
+  {% endif %}
+
+  <div class="signup-container">
+    <!-- LEFT SIDE -->
+    <div class="signup-left">
+      <h1>Faaji Sticks</h1>
+      <p>
+        Join Faaji Sticks and simplify ticket management — from creation to
+        resolution.
+      </p>
+      <img src="{{ asset('images/ticket.jpg') }}" alt="Sign Up Illustration" />
+    </div>
+
+    <!-- RIGHT SIDE -->
+    <div class="signup-right">
+      <h2>Create Account</h2>
+      <p>Sign up to start managing tickets</p>
+
+      <form method="post" class="signup-form">
+        <div class="form-group">
+          <label for="name">Full Name</label>
+          <input id="name" name="name" placeholder="John Doe" />
+          {% if errors.name %}
+            <p class="error">{{ errors.name }}</p>
+          {% endif %}
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" />
+          {% if errors.email %}
+            <p class="error">{{ errors.email }}</p>
+          {% endif %}
+        </div>
+
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input id="password" name="password" type="password" placeholder="********" />
+          {% if errors.password %}
+            <p class="error">{{ errors.password }}</p>
+          {% endif %}
+        </div>
+
+        <div class="form-group">
+          <label for="confirmPassword">Confirm Password</label>
+          <input id="confirmPassword" name="confirmPassword" type="password" placeholder="********" />
+          {% if errors.confirmPassword %}
+            <p class="error">{{ errors.confirmPassword }}</p>
+          {% endif %}
+        </div>
+
+        <button type="submit" class="signup-btn">Sign Up</button>
+
+        <p class="redirect">
+          Already have an account?
+          <a href="{{ path('signin') }}">Login</a>
+        </p>
+      </form>
+    </div>
+  </div>
+</section>
+{% endblock %}

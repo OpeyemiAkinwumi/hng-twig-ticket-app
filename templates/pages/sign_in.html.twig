@@ -1,0 +1,52 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Sign In | Faaji Sticks{% endblock %}
+
+{% block body %}
+<section class="signin-section">
+  {% if toast %}
+    <div class="toast {{ toast.type }}">
+      {{ toast.message }}
+    </div>
+  {% endif %}
+
+  <div class="signin-container">
+    <!-- LEFT SIDE -->
+    <div class="signin-left">
+      <h1>Faaji Sticks</h1>
+      <p>Your seamless way to create, track, and resolve tickets — all in one place.</p>
+      <img src="{{ asset('images/ticket.jpg') }}" alt="Login Illustration" />
+    </div>
+
+    <!-- RIGHT SIDE -->
+    <div class="signin-right">
+      <h2>Welcome Back</h2>
+      <p>Login to manage your tickets</p>
+
+      <form method="post" class="signin-form">
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input id="email" type="email" name="email" placeholder="you@example.com" />
+          {% if errors.email %}
+            <p class="error">{{ errors.email }}</p>
+          {% endif %}
+        </div>
+
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input id="password" type="password" name="password" placeholder="********" />
+          {% if errors.password %}
+            <p class="error">{{ errors.password }}</p>
+          {% endif %}
+        </div>
+
+        <button type="submit" class="signin-btn">Login</button>
+
+        <p class="redirect">
+          Don’t have an account? <a href="{{ path('signup') }}">Sign up</a>
+        </p>
+      </form>
+    </div>
+  </div>
+</section>
+{% endblock %}

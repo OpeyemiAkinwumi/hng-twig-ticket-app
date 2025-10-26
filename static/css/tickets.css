@@ -1,0 +1,162 @@
+/* === Section and Layout === */
+.tickets-section {
+  min-height: 100vh;
+  background-color: #f3f2ff;
+  padding: 2.5rem 0;
+}
+
+.tickets-container {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+/* === Header === */
+.tickets-header {
+  margin-bottom: 2.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+}
+
+@media (min-width: 768px) {
+  .tickets-header {
+    flex-direction: row;
+  }
+}
+
+.tickets-title {
+  font-size: 1.875rem;
+  font-weight: 700;
+  color: #2d2a3e;
+}
+
+.tickets-back-btn {
+  margin-top: 1rem;
+  background-color: #6c63ff;
+  color: #fff;
+  padding: 0.5rem 1.25rem;
+  border-radius: 0.5rem;
+  font-weight: 500;
+  transition: background 0.3s;
+  text-decoration: none;
+}
+
+.tickets-back-btn:hover {
+  background-color: #4b47cc;
+}
+
+@media (min-width: 768px) {
+  .tickets-back-btn {
+    margin-top: 0;
+  }
+}
+
+/* === Form === */
+.tickets-form-wrapper {
+  background-color: #fff;
+  border-radius: 1rem;
+  padding: 1.5rem;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  margin-bottom: 2.5rem;
+}
+
+.form-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #2d2a3e;
+  margin-bottom: 1rem;
+}
+
+.tickets-form {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+@media (min-width: 768px) {
+  .tickets-form {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.full-width {
+  grid-column: span 3;
+}
+
+label {
+  font-weight: 500;
+  color: #2d2a3e;
+  margin-bottom: 0.25rem;
+}
+
+.required {
+  color: red;
+}
+
+input,
+select,
+textarea {
+  border: 1px solid #d1d5db;
+  border-radius: 0.5rem;
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  outline: none;
+  transition: box-shadow 0.2s;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  box-shadow: 0 0 0 2px #6c63ff;
+}
+
+textarea {
+  min-height: 6rem;
+  resize: vertical;
+}
+
+.form-actions {
+  grid-column: span 3;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.submit-btn {
+  background-color: #6c63ff;
+  color: white;
+  border: none;
+  padding: 0.5rem 1.5rem;
+  border-radius: 0.5rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.submit-btn:hover {
+  background-color: #4b47cc;
+}
+
+/* === Ticket List === */
+.tickets-list {
+  margin-top: 2rem;
+}
+
+.list-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #2d2a3e;
+  margin-bottom: 1rem;
+}
+
+.no-tickets {
+  text-align: center;
+  color: #6b6780;
+}

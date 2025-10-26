@@ -1,0 +1,118 @@
+.footer-container {
+  margin-top: 1.25rem;        /* mt-5 */
+  display: flex;              /* flex */
+  align-items: center;        /* items-center */
+  justify-content: center;    /* justify-center */
+  width: 100%;                /* w-full */
+  height: 150px;              /* h-[150px] */
+  background-color: var(--background, #ffffff); /* text-background equivalent */
+}
+
+.footer-text {
+  font-size: 0.875rem;        /* text-sm */
+  font-weight: 700;           /* font-bold */
+  color: #000000;             /* Adjust to suit your theme */
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 70px;
+  width: 100%;
+  background-color: white;
+  border-bottom: 3px solid rgba(0, 0, 0, 0.4);
+  position: relative;
+}
+
+.navbar-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 90%;
+  max-width: 1440px;
+  color: #1f1f1f; /* equivalent to text-primary-dark */
+}
+
+.navbar-logo {
+  font-weight: bold;
+  font-size: 1.125rem;
+  text-decoration: none;
+  color: inherit;
+}
+
+@media (min-width: 1024px) {
+  .navbar-logo {
+    font-size: 1.25rem;
+  }
+}
+
+/* Desktop links */
+.navbar-links {
+  display: none;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+@media (min-width: 1024px) {
+  .navbar-links {
+    display: flex;
+  }
+}
+
+.navbar-login {
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+  color: inherit;
+}
+
+.navbar-signup {
+  background-color: #1f1f1f; /* primary dark */
+  color: white;
+  padding: 0.5rem 1.25rem;
+  border-radius: 9999px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 0.3s;
+}
+
+.navbar-signup:hover {
+  background-color: #22d665; /* accent color */
+}
+
+/* Mobile toggle */
+.navbar-toggle {
+  background: none;
+  border: none;
+  color: #1f1f1f;
+  display: block;
+}
+
+@media (min-width: 1024px) {
+  .navbar-toggle {
+    display: none;
+  }
+}
+
+/* Mobile dropdown */
+.navbar-mobile {
+  position: absolute;
+  top: 70px;
+  left: 0;
+  width: 100%;
+  background-color: white;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.5rem 0;
+  transition: all 0.3s ease-in-out;
+}
+
+.hidden {
+  display: none;
+}
+
+

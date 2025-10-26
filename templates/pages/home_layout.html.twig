@@ -1,0 +1,12 @@
+{# templates/home_layout.twig #}
+{% extends "base.html.twig" %}
+
+{% block body %}
+  {% include "navbar.twig" %}
+
+  <main>
+    {% block content %}{% endblock %}
+  </main>
+
+  {% include "footer.twig" %}
+{% endblock %}

@@ -1,0 +1,23 @@
+<nav class="navbar">
+  <div class="navbar-container">
+    {# Logo #}
+    <a href="/" class="navbar-logo">Faaji-Sticks</a>
+
+    {# Desktop Menu #}
+    <div class="navbar-links">
+      <a href="/sign-in" class="navbar-login">Login</a>
+      <a href="/sign-up" class="navbar-signup">Get Started</a>
+    </div>
+
+    {# Mobile Menu Button (toggle handled in JS) #}
+    <button class="navbar-toggle" id="menuToggle" aria-label="Toggle menu">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+  </div>
+
+  {# Mobile Dropdown Menu #}
+  <div class="navbar-mobile hidden" id="mobileMenu">
+    <a href="/sign-in" class="navbar-login">Login</a>
+    <a href="/sign-up" class="navbar-signup">Get Started</a>
+  </div>
+</nav>
